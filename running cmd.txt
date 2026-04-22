@@ -1,0 +1,3 @@
+backend activate cmd = source venv/bin/activate
+
+backend runnning cmd = python main.py
